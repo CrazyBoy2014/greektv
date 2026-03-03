@@ -1,0 +1,76 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ERT_ERTNews", tvg-name="EPT News", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-news-gr.png",EPT News
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTNews/default/index.mpd
+#EXTINF:-1 tvg-name="EPT News 2",EPT News 2
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTNews2/default/index.mpd
+#EXTINF:-1 tvg-name="EPT News 3",EPT News 3
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTNews3/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERT1", tvg-name="EPT 1", tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/ERT1_logo_2020.svg/960px-ERT1_logo_2020.svg.png",ΕΡΤ 1
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERT1/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERT2", tvg-name="EPT 2 ΣΠΟΡ", tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/ERT_2_Spor_Logo_2025.svg/960px-ERT_2_Spor_Logo_2025.svg.png",ΕΡΤ 2 ΣΠΟΡ
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERT2/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERT3", tvg-name="EPT 3", tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/960px-ERT3_logo_2020.svg.png",ΕΡΤ 3
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERT3/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports1", tvg-name="EPT Sports 1", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-1-gr.png",ΕΡΤ Sports 1
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports1/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports2", tvg-name="EPT Sports 2", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-2-gr.png",EPT Sports 2
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports2/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports3", tvg-name="EPT Sports 3", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-3-gr.png",EPT Sports 3
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports3/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports4", tvg-name="EPT Sports 4", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-4-gr.png",EPT Sports 4
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports4/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports5", tvg-name="EPT Sports 5", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-5-gr.png",EPT Sports 5
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports5/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTSports6", tvg-name="EPT Sports 6", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-sports-6-gr.png",EPT Sports 6
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTSports6/default/index.mpd
+#EXTINF:-1 tvg-id="ERT_ERTKids", tvg-name="EPT Kids", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ert-kids-gr.png",EPT Kids
+#KODIPROP:inputstream=inputstream.adaptive
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTKids/default/index.mpd
+#EXTINF:-1 tvg-name="Alpha", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/alpha-tv-gr.png",Alpha
+#KODIPROP:inputstream=inputstream.adaptive
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Star",tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/star-channel-gr.png",Star
+#KODIPROP:inputstream=inputstream.adaptive
+https://livestar.siliconweb.com/starvod/star4/star4.m3u8
+#EXTINF:-1 tvg-name="ANT1", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/ant1-gr.png",ANT1
+#KODIPROP:inputstream=inputstream.adaptive
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+#EXTINF:-1 tvg-id="ANTCOMEDY", tvg-name="ANT1 Comedy", tvg-logo="https://antenna-ott.brightcove.services/static/uploads/b740e876-6d23-4c34-a190-33ae6ff23d2a",ANT1 Comedy
+#KODIPROP:inputstream=inputstream.adaptive
+https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
+#EXTINF:-1 tvg-id="ANTDRAMA", tvg-name="ANT1 Drama", tvg-logo="https://antenna-ott.brightcove.services/static/uploads/6cab14d5-abc9-4b61-be06-2c1f4977b726",ANT1 Drama
+#KODIPROP:inputstream=inputstream.adaptive
+https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
+#EXTINF:-1 tvg-name="MAK TV", tvg-logo="https://antenna-ott.brightcove.services/static/uploads/9819c497-4073-4254-be02-a5085f422411",MAK TV
+#KODIPROP:inputstream=inputstream.adaptive
+https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
+#EXTINF:-1 tvg-name="Mega News",tvg-logo="https://gr-ermou-prod-cache01.static.cdn.cosmotetvott.gr/ote-prod/channel_logos/meganews_new1-wide.png",Mega News
+#KODIPROP:inputstream=inputstream.adaptive
+https://streamcdnh4-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+#EXTINF:-1 tvg-name="Skai", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/skai-tv-gr.png",Skai
+#KODIPROP:inputstream=inputstream.adaptive
+https://skai-live-gr.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-name="Open", tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/open-tv-gr.png",Open
+#KODIPROP:inputstream=inputstream.adaptive
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+#EXTINF:-1 tvg-name="Panik TV", tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/panikhdnew_2_normal.png",Panik TV
+#KODIPROP:inputstream=inputstream.adaptive
+https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-name="RIK Sat", tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png",RIK Sat
+#KODIPROP:inputstream=inputstream.adaptive
+https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Fashion TV", tvg-logo="https://gr-ermou-prod-cache06.static.cdn.cosmotetvott.gr/ote-prod/channel_logos/fashiontv-wide.png",Fashion TV
+#KODIPROP:inputstream=inputstream.adaptive
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
